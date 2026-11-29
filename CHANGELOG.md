@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+## [1.2.0](https://github.com/apalis-dev/apalis-amqp/releases/tag/v1.2.0)
+
 - *deps(deps)*: bump pin-project from 1.1.13 to 1.2.0 ([#117](https://github.com/apalis-dev/apalis-amqp/pull/117))
 ## [1.1.2](https://github.com/apalis-dev/apalis-amqp/releases/tag/v1.1.2)
 
