@@ -16,23 +16,23 @@ version = "1.1.5"
 criteria = "safe-to-run"
 
 [[exemptions.amq-protocol]]
-version = "10.7.0"
+version = "10.9.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.amq-protocol-tcp]]
-version = "10.7.0"
+version = "10.9.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.amq-protocol-types]]
-version = "10.7.0"
+version = "10.9.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.amq-protocol-uri]]
-version = "10.7.0"
+version = "10.9.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.apalis]]
-version = "1.2.0"
+version = "1.3.0"
 criteria = "safe-to-run"
 
 [[exemptions.apalis-amqp]]
@@ -40,16 +40,20 @@ version = "1.0.0-alpha.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.apalis-codec]]
-version = "1.2.0"
+version = "1.3.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.apalis-core]]
-version = "1.2.0"
+version = "1.3.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.apalis-workflow]]
-version = "1.2.0"
+version = "1.3.0"
 criteria = "safe-to-run"
+
+[[exemptions.array-const-fn-init]]
+version = "0.1.1"
+criteria = "safe-to-deploy"
 
 [[exemptions.asn1-rs]]
 version = "0.7.2"
@@ -84,7 +88,7 @@ version = "3.5.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.async-rs]]
-version = "0.8.13"
+version = "0.8.14"
 criteria = "safe-to-deploy"
 
 [[exemptions.async-task]]
@@ -144,7 +148,7 @@ version = "3.20.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.bytes]]
-version = "1.12.1"
+version = "1.12.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.cbc]]
@@ -152,7 +156,7 @@ version = "0.1.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.cc]]
-version = "1.11.2"
+version = "1.12.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.cfg-if]]
@@ -189,10 +193,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.cookie-factory]]
 version = "0.3.3"
-criteria = "safe-to-deploy"
-
-[[exemptions.core-foundation]]
-version = "0.9.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.core-foundation]]
@@ -316,7 +316,7 @@ version = "2.5.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.find-msvc-tools]]
-version = "0.1.15"
+version = "0.1.16"
 criteria = "safe-to-deploy"
 
 [[exemptions.fixedbitset]]
@@ -340,7 +340,7 @@ version = "0.2.0"
 criteria = "safe-to-run"
 
 [[exemptions.form_urlencoded]]
-version = "1.2.2"
+version = "1.2.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.fs_extra]]
@@ -416,7 +416,7 @@ version = "0.15.5"
 criteria = "safe-to-run"
 
 [[exemptions.hashbrown]]
-version = "0.17.1"
+version = "0.17.2"
 criteria = "safe-to-run"
 
 [[exemptions.hashlink]]
@@ -428,15 +428,15 @@ version = "0.4.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.hickory-net]]
-version = "0.26.3"
+version = "0.26.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.hickory-proto]]
-version = "0.26.3"
+version = "0.26.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.hickory-resolver]]
-version = "0.26.3"
+version = "0.26.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.hmac]]
@@ -492,7 +492,7 @@ version = "0.3.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.ipnet]]
-version = "2.12.2"
+version = "2.12.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.itoa]]
@@ -524,7 +524,7 @@ version = "0.3.107"
 criteria = "safe-to-deploy"
 
 [[exemptions.lapin]]
-version = "4.12.3"
+version = "4.13.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.lazy_static]]
@@ -652,15 +652,15 @@ version = "0.8.3"
 criteria = "safe-to-run"
 
 [[exemptions.pin-project]]
-version = "1.1.13"
+version = "1.2.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.pin-project-internal]]
-version = "1.1.13"
+version = "1.2.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.pin-project-lite]]
-version = "0.2.17"
+version = "0.2.18"
 criteria = "safe-to-deploy"
 
 [[exemptions.piper]]
@@ -692,7 +692,7 @@ version = "0.2.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.prefix-trie]]
-version = "0.8.4"
+version = "0.10.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.proc-macro2]]
@@ -724,11 +724,11 @@ version = "0.5.18"
 criteria = "safe-to-deploy"
 
 [[exemptions.regex-automata]]
-version = "0.4.18"
+version = "0.4.19"
 criteria = "safe-to-run"
 
 [[exemptions.regex-syntax]]
-version = "0.8.11"
+version = "0.8.12"
 criteria = "safe-to-run"
 
 [[exemptions.resolv-conf]]
@@ -764,7 +764,7 @@ version = "0.23.46"
 criteria = "safe-to-deploy"
 
 [[exemptions.rustls-connector]]
-version = "0.23.10"
+version = "0.23.12"
 criteria = "safe-to-deploy"
 
 [[exemptions.rustls-native-certs]]
@@ -876,7 +876,7 @@ version = "0.4.12"
 criteria = "safe-to-deploy"
 
 [[exemptions.smallvec]]
-version = "1.16.5"
+version = "1.16.6"
 criteria = "safe-to-deploy"
 
 [[exemptions.socket2]]
@@ -924,7 +924,7 @@ version = "0.14.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.system-configuration]]
-version = "0.7.0"
+version = "0.8.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.system-configuration-sys]]
@@ -936,7 +936,7 @@ version = "0.2.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.tcp-stream]]
-version = "0.34.17"
+version = "0.34.19"
 criteria = "safe-to-deploy"
 
 [[exemptions.thiserror]]
@@ -1036,7 +1036,7 @@ version = "0.9.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.url]]
-version = "2.5.8"
+version = "2.5.9"
 criteria = "safe-to-deploy"
 
 [[exemptions.utf8_iter]]
@@ -1064,7 +1064,7 @@ version = "0.9.5"
 criteria = "safe-to-deploy"
 
 [[exemptions.walkdir]]
-version = "2.5.0"
+version = "2.5.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.wasi]]
@@ -1192,7 +1192,7 @@ version = "0.1.8"
 criteria = "safe-to-deploy"
 
 [[exemptions.zeroize]]
-version = "1.9.1"
+version = "1.9.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.zerotrie]]
