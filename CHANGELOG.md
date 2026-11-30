@@ -1,5 +1,6 @@
 ## [Unreleased]
 
+- *deps(deps)*: bump tokio-rusqlite from 0.9.0 to 0.10.0 ([#119](https://github.com/apalis-dev/apalis-amqp/pull/119))
 ## [1.2.0](https://github.com/apalis-dev/apalis-amqp/releases/tag/v1.2.0)
 
 - *deps(deps)*: bump pin-project from 1.1.13 to 1.2.0 ([#117](https://github.com/apalis-dev/apalis-amqp/pull/117))
