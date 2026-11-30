@@ -32,7 +32,7 @@ apalis = { version = "1.2.0", default-features = false, features = [
 ] }
 futures-util = "0.3"
 apalis-workflow = { version = "1.2.0" }
-tokio-rusqlite = "0.9.0"
+tokio-rusqlite = "0.10.0"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 
 
