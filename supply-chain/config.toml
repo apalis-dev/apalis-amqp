@@ -92,7 +92,7 @@ version = "0.8.14"
 criteria = "safe-to-deploy"
 
 [[exemptions.async-task]]
-version = "4.7.1"
+version = "4.8.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.async-trait]]
@@ -116,7 +116,7 @@ version = "0.47.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.backon]]
-version = "1.6.0"
+version = "1.7.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.base64]]
@@ -156,7 +156,7 @@ version = "0.1.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.cc]]
-version = "1.12.0"
+version = "1.13.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.cfg-if]]
@@ -316,7 +316,7 @@ version = "2.5.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.find-msvc-tools]]
-version = "0.1.16"
+version = "0.1.17"
 criteria = "safe-to-deploy"
 
 [[exemptions.fixedbitset]]
@@ -368,7 +368,7 @@ version = "0.3.34"
 criteria = "safe-to-deploy"
 
 [[exemptions.futures-lite]]
-version = "2.6.1"
+version = "2.7.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.futures-macro]]
@@ -560,7 +560,7 @@ version = "0.2.0"
 criteria = "safe-to-run"
 
 [[exemptions.memchr]]
-version = "2.8.3"
+version = "2.8.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.minimal-lexical]]
@@ -660,7 +660,7 @@ version = "1.2.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.pin-project-lite]]
-version = "0.2.18"
+version = "0.2.19"
 criteria = "safe-to-deploy"
 
 [[exemptions.piper]]
@@ -744,7 +744,7 @@ version = "0.2.0"
 criteria = "safe-to-run"
 
 [[exemptions.rusqlite]]
-version = "0.42.0"
+version = "0.43.0"
 criteria = "safe-to-run"
 
 [[exemptions.rustc_version]]
@@ -760,7 +760,7 @@ version = "1.1.6"
 criteria = "safe-to-deploy"
 
 [[exemptions.rustls]]
-version = "0.23.46"
+version = "0.23.48"
 criteria = "safe-to-deploy"
 
 [[exemptions.rustls-connector]]
@@ -860,7 +860,7 @@ version = "2.0.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.signal-hook-registry]]
-version = "1.4.8"
+version = "1.4.9"
 criteria = "safe-to-deploy"
 
 [[exemptions.simd_cesu8]]
@@ -912,7 +912,7 @@ version = "3.0.10"
 criteria = "safe-to-deploy"
 
 [[exemptions.sync_wrapper]]
-version = "1.0.2"
+version = "1.0.3"
 criteria = "safe-to-run"
 
 [[exemptions.synstructure]]
@@ -980,7 +980,7 @@ version = "2.7.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.tokio-rusqlite]]
-version = "0.9.0"
+version = "0.10.0"
 criteria = "safe-to-run"
 
 [[exemptions.tokio-stream]]
