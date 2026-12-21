@@ -1,5 +1,6 @@
 ## [Unreleased]
 
+- *deps(deps)*: bump serde from 1.0.229 to 1.0.230 ([#121](https://github.com/apalis-dev/apalis-amqp/pull/121))
 ## [1.3.0](https://github.com/apalis-dev/apalis-amqp/releases/tag/v1.3.0)
 
 - *deps(deps)*: bump tokio-rusqlite from 0.9.0 to 0.10.0 ([#119](https://github.com/apalis-dev/apalis-amqp/pull/119))
