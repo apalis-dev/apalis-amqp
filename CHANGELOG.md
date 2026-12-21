@@ -1,5 +1,6 @@
 ## [Unreleased]
 
+- *deps(deps)*: bump apalis-workflow from 1.3.0 to 1.4.0 ([#122](https://github.com/apalis-dev/apalis-amqp/pull/122))
 ## [1.3.0](https://github.com/apalis-dev/apalis-amqp/releases/tag/v1.3.0)
 
 - *deps(deps)*: bump tokio-rusqlite from 0.9.0 to 0.10.0 ([#119](https://github.com/apalis-dev/apalis-amqp/pull/119))
