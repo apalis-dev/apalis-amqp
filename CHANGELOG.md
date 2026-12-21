@@ -1,5 +1,6 @@
 ## [Unreleased]
 
+- *deps(deps)*: bump tracing-subscriber from 0.3.23 to 0.3.24 ([#128](https://github.com/apalis-dev/apalis-amqp/pull/128))
 ## [1.3.0](https://github.com/apalis-dev/apalis-amqp/releases/tag/v1.3.0)
 
 - *deps(deps)*: bump tokio-rusqlite from 0.9.0 to 0.10.0 ([#119](https://github.com/apalis-dev/apalis-amqp/pull/119))
