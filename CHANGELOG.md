@@ -1,5 +1,6 @@
 ## [Unreleased]
 
+- *deps(deps)*: bump tokio from 1.54.1 to 1.54.2 ([#126](https://github.com/apalis-dev/apalis-amqp/pull/126))
 ## [1.3.0](https://github.com/apalis-dev/apalis-amqp/releases/tag/v1.3.0)
 
 - *deps(deps)*: bump tokio-rusqlite from 0.9.0 to 0.10.0 ([#119](https://github.com/apalis-dev/apalis-amqp/pull/119))
