@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+## [1.4.0](https://github.com/apalis-dev/apalis-amqp/releases/tag/v1.4.0)
+
 - *deps(deps)*: bump apalis-codec from 1.3.0 to 1.4.0 ([#123](https://github.com/apalis-dev/apalis-amqp/pull/123))
 ## [1.3.0](https://github.com/apalis-dev/apalis-amqp/releases/tag/v1.3.0)
 
